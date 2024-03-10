@@ -1,7 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-    output:'export',
-  };
-  /* module.exports = nextConfig*/
-  export default nextConfig;
-  
+  reactStrictMode: true,
+  output: "export",
+  compiler: {
+    styledComponents: true,
+  },
+};
+/* module.exports = nextConfig*/
+export default nextConfig;
