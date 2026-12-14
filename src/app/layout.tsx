@@ -1,43 +1,28 @@
-import { Inter } from "next/font/google";
 import type { Metadata } from "next";
+import { Inter, JetBrains_Mono } from "next/font/google";
+import "./globals.css";
 
-import Header from "./(root)/header/header";
-import Footer from "./(root)/footer/footer";
-import "../../shared/styles/styles.css"
-import AppPaths from "./contants/paths";
-
-const inter = Inter({ subsets: ["latin"] });
+const sans = Inter({ subsets: ["latin"], variable: "--font-sans" });
+const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
-  title: "Personal Website",
+  title: "Vishnu Chittari",
+  description:
+    "Software engineer building full-stack apps, distributed backends, and data-driven trading systems.",
+  metadataBase: new URL("https://vchittar.github.io"),
+  openGraph: {
+    title: "Vishnu Chittari",
+    description:
+      "Software engineer building full-stack apps, distributed backends, and data-driven trading systems.",
+    url: "https://vchittar.github.io",
+    type: "website",
+  },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <body className="main-page">
-        {/* <header className='py-6'>
-            <nav className='container flex items-center justify-between'>
-              <ul>
-                <li>
-                  <Link href='/'>Home</Link>
-                  <Link href='/blog'>Blog</Link>
-                  <Link href='/about'>About</Link>
-                  <Link href='/resume'>Resume</Link>
-                </li>
-              </ul>
-            </nav>
-          </header> */}
-        <Header />
-
-        <main>{children}</main>
-
-        <Footer />
-      </body>
+    <html lang="en" className={`${sans.variable} ${mono.variable}`}>
+      <body className="font-sans">{children}</body>
     </html>
   );
 }

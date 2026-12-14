@@ -1,10 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // Static export for GitHub Pages (writes to ./out)
   output: "export",
-  compiler: {
-    styledComponents: true,
-  },
+  images: { unoptimized: true },
 };
-/* module.exports = nextConfig*/
+
 export default nextConfig;
