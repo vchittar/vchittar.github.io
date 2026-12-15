@@ -37,9 +37,25 @@ export type Project = {
   /** Public repo URL. Omit for private repos. */
   href?: string;
   private?: boolean;
+  /** Path to a long-form write-up on this site. */
+  post?: string;
 };
 
 export const featured: Project[] = [
+  {
+    name: "reconcile-comics",
+    summary:
+      "An AI-assisted automation layer for my self-hosted comics library. Claude Code and I built it together; I set the rules and approve every deletion.",
+    details: [
+      "Reclaimed 55 GB (524 duplicate files) by finding issues already reprinted in owned omnibus editions",
+      "Every removal is checked story by story against GCD, ComicVine and Metron, then guarded with snapshot and rollback",
+      "Eight scheduled read-only jobs on a self-hosted runner, plus a daily dashboard of decisions waiting on me",
+      "538 tests across 52 suites, written as every incident turned into a rule",
+    ],
+    stack: ["Python", "Claude Code", "GitHub Actions", "Komga"],
+    private: true,
+    post: "/projects/reconcile-comics/",
+  },
   {
     name: "RailCommute",
     summary:
@@ -90,18 +106,6 @@ export const featured: Project[] = [
       "Live Coinbase and Polymarket WebSocket feeds with a monitoring dashboard",
     ],
     stack: ["Python", "WebSockets", "Docker"],
-    private: true,
-  },
-  {
-    name: "reconcile-comics",
-    summary:
-      "Library automation for a self-hosted Komga comics server that reclaims disk space safely.",
-    details: [
-      "Finds single issues and trade paperbacks fully superseded by an owned omnibus edition",
-      "Guarded, dry-run-by-default apply step that repoints read lists before deleting",
-      "Generates a weekly dashboard of pending decisions, progress, and health checks",
-    ],
-    stack: ["Python", "Komga", "Claude Code"],
     private: true,
   },
 ];
