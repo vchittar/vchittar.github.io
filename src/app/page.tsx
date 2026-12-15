@@ -1,4 +1,4 @@
-import { earlier, featured, profile, skills, type Project } from "@/data/site";
+import { featured, profile, skills, type Project } from "@/data/site";
 
 const nav = [
   { label: "About", href: "#about" },
@@ -171,28 +171,6 @@ export default function Home() {
               <FeaturedCard key={p.name} p={p} />
             ))}
           </div>
-
-          <h3 className="mb-6 mt-16 font-mono text-sm uppercase tracking-wider text-neutral-500">
-            Earlier work &amp; coursework
-          </h3>
-          <ul className="divide-y divide-neutral-900 border-y border-neutral-900">
-            {earlier.map((p) => (
-              <li key={p.name}>
-                <a
-                  href={p.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex flex-col gap-1 py-4 sm:flex-row sm:items-center sm:gap-6"
-                >
-                  <span className="w-48 shrink-0 font-medium text-white group-hover:text-accent">
-                    {p.name}
-                  </span>
-                  <span className="flex-1 text-sm text-neutral-400">{p.summary}</span>
-                  <span className="font-mono text-xs text-neutral-500">{p.stack.join(" · ")}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
         </section>
 
         {/* Contact */}

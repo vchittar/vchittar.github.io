@@ -6,7 +6,7 @@ export const profile = {
   intro:
     "I build full-stack web apps, distributed backends, and data-driven systems — and I like automating the tedious parts of everyday life.",
   about: [
-    "I've been writing software for over a decade, starting with systems programming in C and algorithms coursework, and moving through MEAN-stack and Vue apps into today's TypeScript, Java, and Python work.",
+    "I've been writing software for over a decade, from systems programming in C through MEAN-stack and Vue apps into today's TypeScript, Java, and Python work.",
     "Lately I've been focused on three things: practical tools that solve my own problems (like tracking a train commute), service-oriented backends with Spring Cloud, and quantitative trading research — backtesting, signal engines, and automated execution.",
     "I run a homelab, and a lot of my side projects end up as self-hosted services in Docker.",
   ],
@@ -103,57 +103,5 @@ export const featured: Project[] = [
     ],
     stack: ["Python", "Komga", "Claude Code"],
     private: true,
-  },
-];
-
-export const earlier: Project[] = [
-  {
-    name: "gesturelink",
-    summary: "Website for a team gesture-recognition project.",
-    details: [],
-    stack: ["Python"],
-    href: "https://github.com/vchittar/gesturelink",
-  },
-  {
-    name: "MallocLab",
-    summary: "A custom malloc implementation in C with 16-byte alignment.",
-    details: [],
-    stack: ["C"],
-    href: "https://github.com/vchittar/MallocLab",
-  },
-  {
-    name: "BufferBomb",
-    summary: "Buffer-overflow exploitation lab from a systems course.",
-    details: [],
-    stack: ["C"],
-    href: "https://github.com/vchittar/BufferBomb-Lab-CSC-252",
-  },
-  {
-    name: "CSC 252 / 254",
-    summary: "Computer organization and programming-language-design coursework.",
-    details: [],
-    stack: ["C"],
-    href: "https://github.com/vchittar/CSC-254",
-  },
-  {
-    name: "N-Queens",
-    summary: "N-Queens solvers in Java and Scheme (Racket).",
-    details: [],
-    stack: ["Java", "Racket"],
-    href: "https://github.com/vchittar/nQueens",
-  },
-  {
-    name: "K-Means & Clustering",
-    summary: "K-means and hierarchical clustering implementations for an AI course.",
-    details: [],
-    stack: ["Java"],
-    href: "https://github.com/vchittar/K-Means",
-  },
-  {
-    name: "Sandbox",
-    summary: "A MEAN-stack (MongoDB, Express, Angular, Node) app.",
-    details: [],
-    stack: ["JavaScript"],
-    href: "https://github.com/vchittar/Sandbox",
   },
 ];
