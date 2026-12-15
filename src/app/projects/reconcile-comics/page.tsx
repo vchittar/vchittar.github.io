@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteFooter, SiteHeader, Tags } from "@/components/chrome";
+import { ApplyDiagram, Figure, RuleLoopDiagram, SystemDiagram } from "@/components/diagrams/reconcile";
 
 export const metadata: Metadata = {
   title: "reconcile-comics: letting an AI help run my comics library | Vishnu Chittari",
@@ -155,6 +156,17 @@ export default function ReconcileComicsPost() {
             story.</strong> Following it across thousands of files was not.
           </P>
 
+          <H2>Architecture</H2>
+          <P>
+            Everything runs on the NAS. A self-hosted GitHub Actions runner does the scheduled work,
+            because only that machine can reach Komga&apos;s database, CLU&apos;s API, the local Grand
+            Comics Database and the files themselves. Results are committed back to GitHub, which is
+            where Claude Code and I pick them up.
+          </P>
+          <Figure caption="Read-only jobs can look at everything; only the guarded tools can change anything, and only for IDs I've approved.">
+            <SystemDiagram />
+          </Figure>
+
           <H2>How I used AI</H2>
           <P>
             I built the project with Claude Code, and the AI played two roles: engineer and operator.
@@ -199,6 +211,9 @@ export default function ReconcileComicsPost() {
             that proves it. When something went wrong, the fix wasn&apos;t &ldquo;remember not to do
             that.&rdquo; It was a guard the code could not skip.
           </P>
+          <Figure caption="The loop that grew the project from one script to 74 tools and 538 tests in a month.">
+            <RuleLoopDiagram />
+          </Figure>
 
           <H2>How a removal actually happens</H2>
           <P>
@@ -223,6 +238,10 @@ export default function ReconcileComicsPost() {
               </li>
             ))}
           </ol>
+          <P>Zooming in on that last step, here is what a single approved removal goes through:</P>
+          <Figure caption="Every mutation has a check in front of it and a rollback behind it. Refusals happen before anything is touched.">
+            <ApplyDiagram />
+          </Figure>
           <P>
             Evidence is sealed: the audit hashes both the single issue and the edition that covers it,
             and the apply step refuses to act unless those hashes are unchanged. Every operation is

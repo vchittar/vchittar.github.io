@@ -8,12 +8,12 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 export const metadata: Metadata = {
   title: "Vishnu Chittari",
   description:
-    "Software engineer building full-stack apps, distributed backends, and data-driven trading systems.",
+    "Software engineer building full-stack web apps and automation tools.",
   metadataBase: new URL("https://vchittar.github.io"),
   openGraph: {
     title: "Vishnu Chittari",
     description:
-      "Software engineer building full-stack apps, distributed backends, and data-driven trading systems.",
+      "Software engineer building full-stack web apps and automation tools.",
     url: "https://vchittar.github.io",
     type: "website",
   },

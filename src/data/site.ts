@@ -4,10 +4,10 @@ export const profile = {
   name: "Vishnu Chittari",
   tagline: "Software engineer",
   intro:
-    "I build full-stack web apps, distributed backends, and data-driven systems — and I like automating the tedious parts of everyday life.",
+    "I build full-stack web apps and automation tools, and I like automating the tedious parts of everyday life.",
   about: [
     "I've been writing software for over a decade, from systems programming in C through MEAN-stack and Vue apps into today's TypeScript, Java, and Python work.",
-    "Lately I've been focused on three things: practical tools that solve my own problems (like tracking a train commute), service-oriented backends with Spring Cloud, and quantitative trading research — backtesting, signal engines, and automated execution.",
+    "Lately I've been focused on practical tools that solve my own problems, like tracking a train commute or keeping a large media library in order, and on using AI coding agents to build and operate them safely.",
     "I run a homelab, and a lot of my side projects end up as self-hosted services in Docker.",
   ],
   links: {
@@ -67,45 +67,6 @@ export const featured: Project[] = [
       "Multi-date fare search and a split-ticket finder to see the whole fare curve",
     ],
     stack: ["TypeScript", "Next.js", "PostgreSQL"],
-    private: true,
-  },
-  {
-    name: "The Usual",
-    summary:
-      "Backend for a social platform for discovering restaurant secret menus, built as Spring Cloud microservices.",
-    details: [
-      "Eureka service discovery, Git-backed config server, and an API gateway with circuit breaking",
-      "Backend-for-frontend service that aggregates data for the UI",
-      "Maps service integrating Mapbox for location and route endpoints",
-      "Separate TypeScript UI, config, and API-dataset repos",
-    ],
-    stack: ["Java", "Spring Cloud", "Docker", "TypeScript"],
-    private: true,
-  },
-  {
-    name: "RobinhoodStrats",
-    summary:
-      "An automated equities trading system that combines a six-layer strategy engine with sentiment analysis and AI-assisted decisions.",
-    details: [
-      "Signals computed every 30 minutes in GitHub Actions (VWAP/RSI overlays, VADER sentiment)",
-      "Three-agent LangGraph system: technical + sentiment agents feed a decision agent",
-      "Nightly AutoHypothesis backtests tune strategy parameters",
-      "Golden-cross and volume-trend strategies with stop-loss management",
-    ],
-    stack: ["Python", "LangGraph", "GitHub Actions", "Docker"],
-    private: true,
-  },
-  {
-    name: "PolyBTCMarkets",
-    summary:
-      "A pure-math scalper for Polymarket's 5-minute BTC up/down binary markets.",
-    details: [
-      "Pivot-break trend-shift detection across 1m / 5m / 1h BTC bars",
-      "Confidence buckets calibrated from a backtest of historically resolved markets",
-      "Ride-to-resolution exits that respect the path-dependence of binary contracts",
-      "Live Coinbase and Polymarket WebSocket feeds with a monitoring dashboard",
-    ],
-    stack: ["Python", "WebSockets", "Docker"],
     private: true,
   },
 ];
